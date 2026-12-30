@@ -1,0 +1,28 @@
+[project]
+name = "diffusion-for-image-restoration"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "servoing", email = "Gaspard.Servoin@grenoble-inp.org" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.6.0",
+    "torch>=2.16.0",
+    "torchvision>=0.29.2",
+]
+
+[project.scripts]
+diffusion-for-image-restoration = "diffusion_for_image_restoration:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]
